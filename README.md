@@ -12,13 +12,6 @@ A fully featured **Ludo board game** built in Unity, supporting **4 players** (R
 
 ---
 
-## 📸 Screenshots
-
-| Gameplay View |
-|---|
-| ![Ludo Game Screenshot](58da5b3d-e4ed-453a-b9f7-5aac4147d3f1.png) |
-
----
 
 ## 🕹️ Features
 
